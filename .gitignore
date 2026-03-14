@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.DS_Store
+.vscode/
+
+common/dataset/
+dataset.zip
+*.npy
+
+*.docx
+.~*
